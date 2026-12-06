@@ -2,3 +2,7 @@ packages:
   - examples/*
   - packages/*
   - .
+
+# Refuse npm releases younger than 3 days (value in minutes), so a hijacked release is
+# usually pulled before it can be installed. Needs pnpm 10.16+.
+minimumReleaseAge: 4320
